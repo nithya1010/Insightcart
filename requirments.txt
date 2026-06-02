@@ -1,7 +1,5 @@
-numpy
+streamlit
 pandas
-matplotlib
-seaborn
-joblib
-streamlit 
+numpy
 scikit-learn
+joblib

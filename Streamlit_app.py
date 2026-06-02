@@ -14,7 +14,7 @@ st.set_page_config(
 # ---------------------------
 # Load Model
 # ---------------------------
-model = joblib.load("../models/best_model.pkl")
+model = joblib.load("models/best_model.pkl")
 
 # ---------------------------
 # Mappings
